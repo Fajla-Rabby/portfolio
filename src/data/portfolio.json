@@ -1,0 +1,149 @@
+{
+  "personal": {
+    "name": "Fajla Rabby",
+    "title": "Backend Developer",
+    "taglines": [
+      "Backend Developer",
+      "System Architect",
+      "AI Enthusiast"
+    ],
+    "funLine": "i write code that runs while you sleep",
+    "shortBio": "I'm a Backend Software Engineer who loves turning complex ideas into reliable, scalable systems.",
+    "fullBio": "I'm a Backend Software Engineer who loves turning complex ideas into reliable, scalable systems.\n\nThese days, I'm building AI-powered video processing pipelines at TubeOnAI using Laravel 10, Redis, Docker, and Horizon. Most of my work lives behind the scenes — background jobs, service layers, caching systems — but that's what I enjoy most: making things work smoothly and efficiently.\n\nI've spent a lot of time working with Laravel queues, Redis caching, and service-oriented architecture, making sure our async jobs run fast and fault-tolerant. I also get to integrate with multiple AI providers (OpenAI, Claude, Gemini, Azure), which has taught me a lot about designing clean APIs and handling failures gracefully.\n\nMy goal is simple — to write clean, maintainable code that scales, and to keep learning how great backend systems are built.",
+    "email": "fajlarabby@email.com",
+    "location": "Bangladesh",
+    "avatar": null,
+    "resumeUrl": "/resume.pdf",
+    "currentWork": "Currently building AI-powered video pipelines at TubeOnAI"
+  },
+  "social": [
+    { "platform": "GitHub", "url": "https://github.com/fajlarabby", "icon": "Github" },
+    { "platform": "LinkedIn", "url": "https://linkedin.com/in/fajlarabby", "icon": "Linkedin" },
+    { "platform": "Twitter", "url": "https://twitter.com/fajlarabby", "icon": "Twitter" },
+    { "platform": "Email", "url": "mailto:fajlarabby@email.com", "icon": "Mail" }
+  ],
+  "projects": [
+    {
+      "title": "TubeOnAI - AI Video Processing",
+      "description": "An AI-powered video processing platform that automatically generates summaries, transcripts, and insights from video content. Built with a robust queue system handling thousands of jobs daily with fault-tolerant architecture.",
+      "tech": ["Laravel 10", "Redis", "Docker", "Horizon", "OpenAI", "MySQL"],
+      "liveUrl": "https://tubeonai.com",
+      "githubUrl": null,
+      "image": null,
+      "featured": true
+    },
+    {
+      "title": "API Gateway & Service Layer",
+      "description": "A scalable API gateway integrating multiple AI providers (OpenAI, Claude, Gemini, Azure) with automatic failover, rate limiting, and response caching. Handles 10K+ requests/day with 99.9% uptime.",
+      "tech": ["PHP", "Laravel", "Redis", "S3", "Stripe", "Sanctum"],
+      "liveUrl": null,
+      "githubUrl": "https://github.com/fajlarabby/api-gateway",
+      "image": null,
+      "featured": true
+    }
+  ],
+  "skills": [
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "PHP", "icon": "code" },
+        { "name": "Laravel 10", "icon": "code" },
+        { "name": "REST APIs", "icon": "code" },
+        { "name": "Service Architecture", "icon": "code" }
+      ]
+    },
+    {
+      "category": "Database & Cache",
+      "items": [
+        { "name": "MySQL", "icon": "database" },
+        { "name": "Redis", "icon": "database" },
+        { "name": "S3", "icon": "database" }
+      ]
+    },
+    {
+      "category": "DevOps",
+      "items": [
+        { "name": "Docker", "icon": "server" },
+        { "name": "Laravel Horizon", "icon": "server" },
+        { "name": "Queue Systems", "icon": "server" }
+      ]
+    },
+    {
+      "category": "AI Integration",
+      "items": [
+        { "name": "OpenAI", "icon": "brain" },
+        { "name": "Claude", "icon": "brain" },
+        { "name": "Gemini", "icon": "brain" },
+        { "name": "Azure AI", "icon": "brain" }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        { "name": "Stripe", "icon": "tool" },
+        { "name": "Sanctum", "icon": "tool" },
+        { "name": "Git", "icon": "tool" }
+      ]
+    },
+    {
+      "category": "Interested In",
+      "items": [
+        { "name": "Golang", "icon": "sparkle" },
+        { "name": "Microservices", "icon": "sparkle" },
+        { "name": "Scalable Systems", "icon": "sparkle" }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah Chen",
+      "role": "Engineering Manager",
+      "company": "TechCorp",
+      "text": "Fajla is one of the most reliable backend engineers I've worked with. His queue architecture reduced our processing time by 60%.",
+      "avatar": null
+    },
+    {
+      "name": "Ahmed Rahman",
+      "role": "CTO",
+      "company": "StartupXYZ",
+      "text": "Fajla built our entire API integration layer from scratch. Clean code, excellent documentation, and always delivers on time.",
+      "avatar": null
+    },
+    {
+      "name": "Maria Lopez",
+      "role": "Product Manager",
+      "company": "DataFlow Inc",
+      "text": "Working with Fajla was a game-changer. He doesn't just write code — he architects solutions that scale beautifully.",
+      "avatar": null
+    }
+  ],
+  "blog": [
+    {
+      "title": "Building Fault-Tolerant Queue Systems with Laravel Horizon",
+      "date": "2025-12-15",
+      "excerpt": "How I designed a queue architecture that handles 10K+ jobs daily with automatic retries and dead letter queues.",
+      "url": "#",
+      "tags": ["Laravel", "Redis", "Architecture"]
+    },
+    {
+      "title": "Integrating Multiple AI Providers: A Clean Architecture Approach",
+      "date": "2025-11-20",
+      "excerpt": "Lessons learned from building a unified API layer for OpenAI, Claude, Gemini, and Azure with automatic failover.",
+      "url": "#",
+      "tags": ["AI", "API Design", "PHP"]
+    },
+    {
+      "title": "Redis Caching Strategies for High-Traffic Laravel Apps",
+      "date": "2025-10-05",
+      "excerpt": "A deep dive into cache invalidation patterns, cache warming, and when to use Redis vs database queries.",
+      "url": "#",
+      "tags": ["Redis", "Performance", "Laravel"]
+    }
+  ],
+  "stats": [
+    { "label": "Years Experience", "value": "3+" },
+    { "label": "Projects Built", "value": "15+" },
+    { "label": "Daily Jobs Processed", "value": "10K+" },
+    { "label": "API Uptime", "value": "99.9%" }
+  ]
+}
